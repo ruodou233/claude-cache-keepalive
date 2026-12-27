@@ -11,7 +11,7 @@ import urllib.request
 
 REPO = "ruodou233/claude-cache-keepalive"
 SKILL = "cache-keepalive"
-LOCAL = "v2026.12.28"
+LOCAL = "v2026.12.28.1"
 TTL = 86400
 
 
